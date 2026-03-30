@@ -3,19 +3,19 @@ from ultralytics import YOLO
 # Load pretrained YOLOv8 model
 model = YOLO("yolov8n.pt")
 
-# Image path (make sure this file exists)
+# Image path 
 image_path = "test.jpg"
 
 # Run prediction
 results = model(image_path)
 
-# 🔥 Show result (FIXED)
+# Show result 
 results[0].show()
 
-# 🔥 Save output image
+# Save output image
 results[0].save("output.jpg")
 
-# 🔥 Print detailed detections
+# Print detailed detections
 for r in results:
     boxes = r.boxes
 
